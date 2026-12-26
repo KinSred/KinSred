@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="./README.md">English</a> &nbsp;|&nbsp; <strong>Tiếng Việt</strong>
+  <a href="https://github.com/KinSred">English</a> &nbsp;|&nbsp; <strong>Tiếng Việt</strong>
 </p>
 
 <a href="https://tribao.site/vi/" target="_blank" rel="noopener noreferrer">
