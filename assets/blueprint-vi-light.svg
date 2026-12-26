@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326" role="img" aria-label="Kiến trúc vận hành hệ sản phẩm EzManager — EZResort, EzPOS, EzRecon, EzQuant">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="324.5" rx="16" fill="#fafafa" stroke="#09090b" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <circle cx="40" cy="36" r="3.5" fill="#4d7c0f"/>
+  <text x="52" y="39.5" class="mono" font-size="10.5" font-weight="600" fill="#3f6212" letter-spacing="0.9">LUỒNG VẬN HÀNH &amp; NỀN TẢNG EZMANAGER</text>
+  <text x="864" y="39.5" text-anchor="end" class="mono" font-size="10" fill="#71717a" letter-spacing="0.7">OFFLINE-FIRST · MULTI-TENANT · HARDWARE I/O</text>
+
+  <line x1="36" y1="54" x2="864" y2="54" stroke="#09090b" stroke-opacity="0.08" stroke-width="1"/>
+
+  <g transform="translate(36, 70)">
+    <rect x="0" y="0" width="192" height="98" rx="11" fill="#f7fee7" stroke="#65a30d" stroke-opacity="0.75" stroke-width="1.25"/>
+    <text x="14" y="23" class="mono" font-size="10" font-weight="600" fill="#3f6212" letter-spacing="0.5">01 / TIỀN SẢNH</text>
+    <text x="14" y="45" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Sơ đồ phòng &amp; Lịch đặt</text>
+    <text x="14" y="65" class="sans" font-size="11" fill="#52525b">Trạng thái phòng realtime,</text>
+    <text x="14" y="81" class="sans" font-size="11" fill="#52525b">check-in / out đa cơ sở.</text>
+  </g>
+
+  <path d="M 232 119 L 244 119 M 240 115 L 244 119 L 240 123" fill="none" stroke="#4d7c0f" stroke-opacity="0.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(248, 70)">
+    <rect x="0" y="0" width="192" height="98" rx="11" fill="#ffffff" stroke="#09090b" stroke-opacity="0.11" stroke-width="1"/>
+    <text x="14" y="23" class="mono" font-size="10" font-weight="600" fill="#71717a" letter-spacing="0.5">02 / NHÀ HÀNG &amp; POS</text>
+    <text x="14" y="45" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Order &amp; Quầy bán</text>
+    <text x="14" y="65" class="sans" font-size="11" fill="#52525b">Gọi món tại bàn, tách gộp</text>
+    <text x="14" y="81" class="sans" font-size="11" fill="#52525b">bill, ghi thẳng vào tiền phòng.</text>
+  </g>
+
+  <path d="M 444 119 L 456 119 M 452 115 L 456 119 L 452 123" fill="none" stroke="#09090b" stroke-opacity="0.30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(460, 70)">
+    <rect x="0" y="0" width="192" height="98" rx="11" fill="#ffffff" stroke="#09090b" stroke-opacity="0.11" stroke-width="1"/>
+    <text x="14" y="23" class="mono" font-size="10" font-weight="600" fill="#71717a" letter-spacing="0.5">03 / BẾP &amp; KHO</text>
+    <text x="14" y="45" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Báo bếp &amp; Tồn kho</text>
+    <text x="14" y="65" class="sans" font-size="11" fill="#52525b">Đẩy phiếu chế biến ngay,</text>
+    <text x="14" y="81" class="sans" font-size="11" fill="#52525b">trừ kho theo định lượng món.</text>
+  </g>
+
+  <path d="M 656 119 L 668 119 M 664 115 L 668 119 L 664 123" fill="none" stroke="#09090b" stroke-opacity="0.30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(672, 70)">
+    <rect x="0" y="0" width="192" height="98" rx="11" fill="#ffffff" stroke="#09090b" stroke-opacity="0.11" stroke-width="1"/>
+    <text x="14" y="23" class="mono" font-size="10" font-weight="600" fill="#71717a" letter-spacing="0.5">04 / CÔNG NỢ &amp; CA</text>
+    <text x="14" y="45" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Công nợ &amp; Chốt ca</text>
+    <text x="14" y="65" class="sans" font-size="11" fill="#52525b">Theo dõi nợ đối tác lữ hành</text>
+    <text x="14" y="81" class="sans" font-size="11" fill="#52525b">và đối soát tiền cuối ca.</text>
+  </g>
+
+  <line x1="238" y1="168" x2="238" y2="196" stroke="#09090b" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="662" y1="168" x2="662" y2="196" stroke="#09090b" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <g transform="translate(36, 196)">
+    <rect x="0" y="0" width="404" height="100" rx="11" fill="#ffffff" stroke="#09090b" stroke-opacity="0.11" stroke-width="1"/>
+    <rect x="14" y="14" width="160" height="20" rx="5" fill="#ecfccb" stroke="#65a30d" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="22" y="27.5" class="mono" font-size="9.5" font-weight="600" fill="#3f6212" letter-spacing="0.5">EZRESORT · PRODUCTION</text>
+    <text x="390" y="27.5" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">3 CƠ SỞ ĐANG CHẠY</text>
+
+    <text x="14" y="54" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Cache Offline &amp; Tách Dữ Liệu Cơ Sở</text>
+    <text x="14" y="74" class="mono" font-size="10.5" fill="#52525b">Firestore Cache · tenantId Rules · RBAC · Auto-Sync</text>
+    <text x="14" y="90" class="sans" font-size="10.5" fill="#71717a">Vẫn tra cứu sơ đồ phòng khi mạng ở resort chập chờn.</text>
+  </g>
+
+  <g transform="translate(460, 196)">
+    <rect x="0" y="0" width="404" height="100" rx="11" fill="#ffffff" stroke="#09090b" stroke-opacity="0.11" stroke-width="1"/>
+    <rect x="14" y="14" width="186" height="20" rx="5" fill="#ecfccb" stroke="#65a30d" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="22" y="27.5" class="mono" font-size="9.5" font-weight="600" fill="#3f6212" letter-spacing="0.5">EZPOS · EZRECON · EZQUANT</text>
+    <text x="390" y="27.5" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">MÃ NGUỒN MỞ</text>
+
+    <text x="14" y="54" class="sans" font-size="13.5" font-weight="700" fill="#09090b">Công Cụ Local-First &amp; Kết Nối Phần Cứng</text>
+    <text x="14" y="74" class="mono" font-size="10.5" fill="#52525b">Electron · IndexedDB · ESC/POS · Web Workers · Python</text>
+    <text x="14" y="90" class="sans" font-size="10.5" fill="#71717a">Bán hàng tại quầy, đối soát COD cục bộ và risk engine.</text>
+  </g>
+</svg>
